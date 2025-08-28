@@ -1,0 +1,15 @@
+```python
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Get the maximum and minimum values in the list
+max_value = max(random_list)
+min_value = min(random_list)
+
+# Print the results
+print("Random list: ", random_list)
+print("Max value: ", max_value)
+print("Min value: ", min_value)
+```
